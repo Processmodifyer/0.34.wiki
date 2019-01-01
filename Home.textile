@@ -1,0 +1,8 @@
+welcome to minecraft classic modded wiki!
+allows to you create:
+mobs
+blocks
+custom level generator
+gui
+throwable item
+and more!
