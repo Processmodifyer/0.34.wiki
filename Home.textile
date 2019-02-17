@@ -1,8 +1,22 @@
-welcome to minecraft classic modded wiki!
-allows to you create:
+welcome to minecraft classic 0.32
+
+in minecraft coder pack, allows to you create:
 mobs
+
 blocks
+
 custom level generator
+
 gui
+
 throwable item
+
+items
+
+custom gui
+
+customate minecraft
+
+custom version
+
 and more!
