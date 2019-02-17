@@ -7,7 +7,8 @@
 # Block.class
 3- create field as public static final Block BLOCKNAME;
 
-4- register block as 		BLOCKNAME = (new BLOCKNAMEBlock(18, 22)).setData(Tile$SoundType.grass, 1.0F, 0.4F, 0.2F);
+4- register block as 		BLOCKNAME = (new BLOCKNAMEBlock(vaule, vaule)).setData(Tile$SoundType.soundname,
+vauleF, vauleF, vauleF);
 
 # SessionData.class
 
