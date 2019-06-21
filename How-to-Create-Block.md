@@ -1,4 +1,4 @@
-This version allows you create custom blocks, check out the tutorial:
+This version allows you create custom blocks, very easy, check out the tutorial:
 
 # Tutorial
 1- create class in eclipse rename BLOCKNAMEBlock.java. 
