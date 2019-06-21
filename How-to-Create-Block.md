@@ -1,6 +1,7 @@
-1- create class in eclipse rename BLOCKNAMEBlock.java. 
+This version allows you create custom blocks, check out the tutorial:
 
 # Tutorial
+1- create class in eclipse rename BLOCKNAMEBlock.java. 
 
 2- create methoid such as protected final int getTextureId(int texture) or  public final void update(Level level, int x, int y, int z, Random rand) or public final void spawnBreakParticles(Level level, int x, int y, int z, ParticleManager particleManager (Optional).
 
