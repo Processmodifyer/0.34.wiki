@@ -9,11 +9,11 @@
 
 4- register block as 		BLOCKNAME = (new BLOCKNAMEBlock(vaule, vaule)).setData(Tile$SoundType.soundname,
 vauleF, vauleF, vauleF);
-ensure to put vaules, Ensure id is correct.
+be sure to put vaules, ensure id is correct.
 # SessionData.class
 
 5- create block in SessionData.java as allowedBlocks.add(Block.BLOCKNAME);
-Ensure isn't used by other block or can crash game.
+ensure that isn't used by other block or can crash game.
 # Done
 TEST
 
