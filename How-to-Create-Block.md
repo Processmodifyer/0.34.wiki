@@ -17,7 +17,7 @@ so ensure isn't used by other block or can crash game.
 # Done
 Check you blocks in creative mode
 # Creating Custom Textures
-1- use paint.net or photoshop, bucase paint do not save transparent, be careful, paint can blank leaves or items textures.
+1- use paint.net or photoshop, because paint do not save transparent, be careful, paint can blank leaves or items textures.
 
 2- draw you custom textures, do not draw default textures.
 
