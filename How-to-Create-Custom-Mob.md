@@ -1,4 +1,4 @@
-creating custom mobs are medium dificulty to program, techne cannot save minecraft classic models, programming required to do this.
+creating custom mobs are medium dificulty to program, techne cannot save minecraft classic models, programming required to do this, Use Mob Snytax to avoid crashes or other issues
 # Mob
 1- Create class MobName.java in com.mojang.minecraft.mob package 
 
