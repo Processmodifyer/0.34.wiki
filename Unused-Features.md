@@ -1,0 +1,16 @@
+### Unused Features
+
+## Entites
+
+# Giant
+giant is unused like flying zombie but is completly unused.
+
+# Old Arrow
+
+Old arrow is unused item that have old behavior of arrow still spawnable via map editing or loading old 0.31_09 save
+
+## Files
+
+terrain2.png file
+
+Is unused
