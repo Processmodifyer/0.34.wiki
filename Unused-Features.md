@@ -9,6 +9,8 @@ giant is unused like flying zombie but is completly unused.
 
 Old arrow is unused item that have old behavior of arrow still spawnable via map editing or loading old 0.31_09 save, is added on 0.33 due replacement with new arrow behavior
 
+### Crocodille
+Crocodille added without model like [Trapoline Without model](https://www.mariowiki.com/File:64trampolinebeta.png) in sm64 hard coded in-game like trapoline sm64 still spawnable via mods.
 ## Files
 ### Terrain2.png
 terrain2.png file Is unused file used for test end of blocks but is not used
