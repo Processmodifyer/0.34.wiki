@@ -14,3 +14,9 @@ Crocodille is added in 0.33 without model like [Trapoline Without model](https:/
 ## Files
 ### Terrain2.png
 terrain2.png file Is unused file used for test end of blocks but is not used
+## Items & Blocks
+
+### Site Opener Block
+Site Opener Block is added in 0.32_05 to test that opens site, becomed unused due to a bug opening too much sites
+### Iron Shovel
+Iron Shovel texture exists in terrain.png but found in code but has not assigned block ID is unobtainable like [Structure Block mcpe 1.0 to 1.2](https://minecraft.gamepedia.com/Structure_Block#History)this, Shovel is accessibled with mods and can see in inventory.
