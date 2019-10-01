@@ -59,12 +59,17 @@ Changed Sky Color to match to minecraft classic 0.24 survival test
 
 Added Cobweb which producted by spiders
 
+Changed Hungerlanger button in Cheat
+
 Changed Sound Library to jcraft to add more sounds
 
 re added arrows to skeletons with fixed bug
 
 added sounds for arrow Hit and pickup, tnt and creeper explosions, mob they make Ooh!, breaking blocks via resource
 
+### Removials
+
+Removed 
 ## Pivate Testing:
 
 ## 0.32_01
