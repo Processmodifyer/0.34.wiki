@@ -1,19 +1,20 @@
-0.31_09
+## 0.31_09
 
 features form 0.30.
 
-Addions
+### Addions
 
 added items.
 
 cheat menu
 
-Changes
+### Changes
+
 Death is no longer permanent; the player is now able to respawn.
 
-0.32
+## 0.32
 
-Changes
+### Changes
 
 renamed to "Minecraft java edition pre-release"
 
@@ -35,22 +36,22 @@ fixed skeleton bug.
 
 changed texture of grass block.
 
-0.32_05
+## 0.32_05
 
-Changes
+### Changes
 
 sky color changed.
 
-update 2:
+### update 2:
 
-Addions
+### Addions
 added lighter, which places fire.
 
 added fire, with no function, can placed via lighter.
 
 
-0.33
-Addions
+## 0.33
+### Addions
 
 features form 0.32_06
 
@@ -64,9 +65,11 @@ re added arrows to skeletons with fixed bug
 
 added sounds for arrow Hit and pickup, tnt and creeper explosions, mob they make Ooh!, breaking blocks via resource
 
-Pivate Testing:
+## Pivate Testing:
 
-0.32_01
+## 0.32_01
+
+### Addions
 
 Monsters are passive due to their hostile AI has removed.
 
@@ -74,7 +77,9 @@ Sheep now spawn with no wool.
 
 changed hud name to "Indev_0.31_(February_3,_2010) update"
 
-0.32_06
+## 0.32_06
+
+### Addions
 
 Skeleton how use human arms than zombie arm still not animate or attacking
 
