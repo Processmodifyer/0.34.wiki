@@ -77,13 +77,15 @@ Removed abillity to spawn Humans, now can spawn with mods
 
 added new sounds for Zombie, skeleton, creeper, spider, pig, sheep (unused)
 
-Added Zombie Pigman, can only spawn on cheats By "Pig Zombie", Uses Player hurt due lack of sound
+Added Zombie Pigman, can only spawn on cheats By "Pig Zombie", Uses Player hurt due lack of sound and are neutral
 
 Added Headset Zombie, Used For Custom AI API, can spawned by cheats, but looks agent AI in education edition
 
 Added Commands, no commands jet
 
 Added Abillity to take ScreenShot, due to a bug now save 20 png files, click in screenshots, F2
+
+Spiders How neutral mob
 
 ### Changes
 
