@@ -91,3 +91,7 @@ Skeleton how use human arms than zombie arm still not animate or attacking
 workbench added
 
 crocodille code and model and texture has added but only spawnable via mods
+
+### Removials
+
+Removed fire or lighter due lost of source code
