@@ -69,7 +69,26 @@ added sounds for arrow Hit and pickup, tnt and creeper explosions, mob they make
 
 ### Removials
 
-Removed 
+Removed abillity to spawn Humans, now can spawn with mods
+
+## 0.33_02
+
+### Addions
+
+added new sounds for Zombie, skeleton, creeper, spider, pig, sheep (unused)
+
+Added Zombie Pigman, can only spawn on cheats By "Pig Zombie", Uses Player hurt due lack of sound
+
+Added Headset Zombie, Used For Custom AI API, can spawned by cheats, but looks agent AI in education edition
+
+Added Commands, no commands jet
+
+Added Abillity to take ScreenShot, due to a bug now save 20 png files, click in screenshots, F2
+
+### Changes
+
+New Chat
+
 ## Pivate Testing:
 
 ## 0.32_01
