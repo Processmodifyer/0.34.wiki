@@ -27,5 +27,8 @@ Check you blocks in creative mode
 4- got to you IDE, put texture id in you block.
 
 and done. you block have custom textures!
+
 WARNING:IF YOU PUT TEXTURE ID 0000 or BELOW WILL CRASH GAME, AVOID THIS.
-1:IF YOU PUT PublicVoid(Texture:1) SNYTAX ERROR WILL BE SHOWN IN COMPILER please learn java to do this if you are non-programmer
+
+1:IF YOU PUT PublicVoid(Texture:1) SNYTAX ERROR WILL BE SHOWN IN COMPILER. please learn java to do this if you are non-
+programmer
