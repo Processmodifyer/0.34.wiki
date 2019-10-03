@@ -20,3 +20,9 @@ terrain2.png file Is unused file used for test end of blocks but is not used
 Site Opener Block is added in 0.32_05 to test that opens site, becomed unused due to a bug opening too much sites
 ### Iron Axe
 Iron Axe texture exists in terrain.png but found in code in ItemShovel class but has not assigned block ID is unobtainable like [Structure Block mcpe 1.0 to 1.2](https://minecraft.gamepedia.com/Structure_Block#History), Iron Axe is accessibled with mods and can see in inventory.
+# Meitoned Features
+List of features is confirmed and don't added
+### New Item Render
+Meitoned that will add new item render like in indev also, dropping feature
+
+But sadly has no added in any update
