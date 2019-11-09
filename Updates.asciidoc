@@ -32,8 +32,6 @@ Removed Arrow still spawnable via mods or loading 0.31_09 map
 
 fixed skeleton bug.
 
-### Changes
-
 changed texture of grass block.
 
 changed gamemode to creative mode.
