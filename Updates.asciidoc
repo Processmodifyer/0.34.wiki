@@ -20,8 +20,6 @@ renamed to "Minecraft java edition pre-release"
 
 arrows and bows; iron axe are currenty unobtainable (expect with mods).
 
-changed gamemode to creative mode.
-
 mobs can spawn in creative mode.
 
 changes to level generator:
@@ -34,7 +32,11 @@ Removed Arrow still spawnable via mods or loading 0.31_09 map
 
 fixed skeleton bug.
 
+### Changes
+
 changed texture of grass block.
+
+changed gamemode to creative mode.
 
 ## 0.32_05
 
@@ -67,6 +69,14 @@ re added arrows to skeletons with fixed bug
 
 added sounds for arrow Hit and pickup, tnt and creeper explosions, mob they make Ooh!, breaking blocks via resource
 
+### Changes
+
+Changed Hungerlanger button in Cheat
+
+Changed Sound Library to jcraft to add more sounds
+
+Changed Sky Color to match to minecraft classic 0.24 survival test
+
 ### Removials
 
 Removed abillity to spawn Humans, now can spawn with mods
@@ -85,11 +95,11 @@ Added Commands, no commands jet
 
 Added Abillity to take ScreenShot, due to a bug now save 20 png files, click in screenshots, F2
 
-Spiders How neutral mob
-
 ### Changes
 
 New Chat
+
+Spiders How neutral mob
 
 ## Pivate Testing:
 
@@ -101,17 +111,21 @@ Monsters are passive due to their hostile AI has removed.
 
 Sheep now spawn with no wool.
 
+### Changes
+
 changed hud name to "Indev_0.31_(February_3,_2010) update"
 
 ## 0.32_06
 
 ### Addions
 
-Skeleton how use human arms than zombie arm still not animate or attacking
-
 workbench added
 
 crocodille code and model and texture has added but only spawnable via mods
+
+### Changes
+
+Skeleton how use human arms than zombie arm still not animate or attacking
 
 ### Removials
 
