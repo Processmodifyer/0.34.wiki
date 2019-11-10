@@ -109,6 +109,7 @@ Hud version is displayed "HALLOWEN"
 Changed various mob textures to hallowen skins
 
 Easter eggs is added
+
 ## Pivate Testing:
 
 ## 0.32_01
