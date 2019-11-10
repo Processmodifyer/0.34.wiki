@@ -7,7 +7,9 @@ giant is unused like flying zombie but is completly unused.
 
 ### Old Arrow
 
-Old arrow is unused item that have old behavior of arrow still spawnable via map editing or loading old 0.31_09 save, is added on 0.33 due replacement with new arrow behavior
+Old arrow is unused item that have old behavior of arrow still spawnable via map editing or loading old 0.31_09 save, is added on 0.33 due replacement with new arrow behavior.
+
+Also, is scrapped in 0.32 due to a bug with skeletons
 
 ### Sheep
 Added in 0.31_09 and scrapped in unknown version due new mob spawn, can still  spawnable via mods or editing save
