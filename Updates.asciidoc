@@ -99,6 +99,16 @@ New Chat
 
 Spiders How neutral mob
 
+## Hallowen 0.33_02
+### Changes
+
+Changed Cheat texts like crazy like "HALOLWEN!"
+
+Hud version is displayed "HALLOWEN"
+
+Changed various mob textures to hallowen skins
+
+Easter eggs is added
 ## Pivate Testing:
 
 ## 0.32_01
