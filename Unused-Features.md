@@ -3,8 +3,9 @@
 ## Entites
 
 ###  Giant
-giant is unused like flying zombie but is completly unused.
+giant is unused but is completly unused.
 
+There's is code for giant to make model bigger, this code don't work
 ### Old Arrow
 
 Old arrow is unused item that have old behavior of arrow still spawnable via map editing or loading old 0.31_09 save, is added on 0.33 due replacement with new arrow behavior.
