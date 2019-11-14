@@ -139,3 +139,20 @@ Skeleton how use human arms than zombie arm still not animate or attacking
 ### Removials
 
 Removed fire or lighter due lost of source code
+
+## versions In developemt:
+
+## 0.34_02
+
+### Planned Addions
+
+Chicken (only with cheats and drops 10 feathers)
+
+Unfinished Villager (only with Cheats)
+
+"More..." in mobs cheat
+
+### Planned Changes
+
+Sky Looks in lastest versions of minecraft
+
