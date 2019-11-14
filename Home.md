@@ -19,6 +19,5 @@ customate minecraft
 
 custom version
 
-and more!
-
-note: hallowen is created in 11 november due am love mario istead of minecraft
+and more you want!
+Note to all: Hallowen is created in 11 november due i love mario instead of minecraft
