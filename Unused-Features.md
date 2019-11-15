@@ -30,7 +30,15 @@ code in ItemShovel class but has not assigned block ID is unobtainable like [Str
 
 ### Iron axe
 
-Iron Axe texture exists in terrain.png
+Iron Axe texture exists in terrain.png used for testing in update as code via mods before 0.32
+
+as 0.32, code is removed
+
+### Top Old Grass block
+
+in flower area exists old version of grass top texture
+
+used in older versions
 
 # Meitoned Features
 List of features is confirmed and don't added
