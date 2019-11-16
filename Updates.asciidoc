@@ -112,6 +112,8 @@ Easter eggs is added
 
 ## 0.33_04
 
+## pre1
+
 ### Addions
 
 Chicken (only with cheats and drops 2 feathers)
@@ -128,7 +130,7 @@ Printer (only with Cheats but explodes 30 chickens on death and are neutral)
 
 Sky Looks in lastest versions of minecraft
 
-Giant how spawnable via cheats instead of hacking the game
+Giant how spawnable via cheats instead of hacking the game (Scrapped in Beta)
 
 ## Pivate Testing:
 
