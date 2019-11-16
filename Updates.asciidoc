@@ -110,6 +110,26 @@ Changed various mob textures to hallowen skins
 
 Easter eggs is added
 
+## 0.33_04
+
+### Addions
+
+Chicken (only with cheats and drops 2 feathers)
+
+Unfinished Villager (only with Mods)
+
+"More..." in mobs cheat
+
+Wolfies (Broken Model, only with cheats)
+
+Printer (only with Cheats but explodes 30 chickens on death and are neutral)
+
+### Changes
+
+Sky Looks in lastest versions of minecraft
+
+Giant how spawnable via cheats instead of hacking the game
+
 ## Pivate Testing:
 
 ## 0.32_01
@@ -142,20 +162,4 @@ Removed fire or lighter due lost of source code
 
 ## versions In developemt:
 
-## 0.33_04
-
-### Planned Addions
-
-Chicken (only with cheats and drops 2 feathers) pre beta drops 10 feathers
-
-Unfinished Villager (only with Cheats)
-
-"More..." in mobs cheat
-
-Wolfies (much like Crocdille without model)
-
-### Planned Changes
-
-Sky Looks in lastest versions of minecraft
-
-Giant how spawnable via cheats instead of hacking the game
+No Versions in dev
