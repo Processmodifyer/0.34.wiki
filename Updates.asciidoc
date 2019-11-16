@@ -146,7 +146,7 @@ Removed fire or lighter due lost of source code
 
 ### Planned Addions
 
-Chicken (only with cheats and drops 10 feathers)
+Chicken (only with cheats and drops 2 feathers) pre beta drops 10 feathers
 
 Unfinished Villager (only with Cheats)
 
