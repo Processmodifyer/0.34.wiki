@@ -152,6 +152,8 @@ Unfinished Villager (only with Cheats)
 
 "More..." in mobs cheat
 
+Wolfies (much like Crocdille without model)
+
 ### Planned Changes
 
 Sky Looks in lastest versions of minecraft
