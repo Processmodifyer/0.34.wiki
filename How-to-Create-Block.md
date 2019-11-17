@@ -16,17 +16,17 @@ be sure to put vaules, ensure id is correct or crash.
 5- create block in SessionData.java as allowedBlocks.add(Block.BLOCKNAME);
 so ensure isn't used by other block or can crash game.
 # Done
-Check you blocks in creative mode
+Check your blocks in creative mode
 # Creating Custom Textures
 1- use paint.net or photoshop, because paint do not save transparent, be careful, paint can blank leaves or items textures.
 
-2- draw you custom textures, do not draw default textures.
+2- draw your custom textures, do not draw default textures.
 
 3- click in save icon in paint.net and in photoshop click file/save.
 
 4- got to you IDE, put texture id in you block.
 
-and done. you block have custom textures!
+and done. your block have custom textures!
 
 WARNING:IF YOU PUT TEXTURE ID 0000 or BELOW WILL CRASH GAME, AVOID THIS.
 
