@@ -122,7 +122,7 @@ Unfinished Villager (only with Mods)
 
 "More..." in mobs cheat
 
-Wolfies (Broken Model, only with cheats)
+Wolfies (Broken Model, only with cheats) (don't get agressive on touch)
 
 Printer (only with Cheats but explodes 30 chickens on death and are neutral)
 
@@ -170,10 +170,18 @@ Removed fire or lighter due lost of source code
 
 Inventory (you can store things in.)
 
-Tnt Taker (called tnt pickuper or etc by other players)
+Tnt Taker (called tnt pickuper or etc by other players, can loud chickEN sounds and summons tnt)
+
+Added Cows (Cheat only, uses old sound)
+
+Added Cutemil (Can only Spawned via hacks, but model is invisible)
+
+Added Enderman (Don't teleport and don't have sound)
+
+Option to change gamemode (Buggy) and removed invert mouse option
 
 ### Planned Changes
 
-Wolfes how have sounds and model fixed
+Wolfes how have sounds and model fixed and how get angry then player hurts them
 
 Gui Test in Cheats
