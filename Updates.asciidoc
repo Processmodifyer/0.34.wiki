@@ -178,10 +178,14 @@ Added Cutemil (Can only Spawned via hacks, but model is invisible)
 
 Added Enderman (Don't teleport and don't have sound)
 
-Option to change gamemode (Buggy) and removed invert mouse option
+Option to change gamemode (Buggy)
 
 ### Planned Changes
 
 Wolfes how have sounds and model fixed and how get angry then player hurts them
 
 Gui Test in Cheats
+
+### Planned Removials
+
+removed invert mouse option replaced by change gamemode option
