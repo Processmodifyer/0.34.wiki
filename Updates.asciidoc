@@ -162,6 +162,18 @@ Skeleton how use human arms than zombie arm still not animate or attacking
 
 Removed fire or lighter due lost of source code
 
-## versions In developemt:
+## versions In development:
 
-No Versions in dev
+## 0.34
+
+### Planned Addions
+
+Inventory (you can store things in.)
+
+Tnt Taker (called tnt pickuper or etc by other players)
+
+### Planned Changes
+
+Wolfes how have sounds and model fixed
+
+Gui Test in Cheats
