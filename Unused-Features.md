@@ -12,6 +12,8 @@ Old arrow is unused item that have old behavior of arrow still spawnable via map
 
 Also, is scrapped in 0.32 due to a bug with skeletons
 
+Then picked up, old Arrow will convert to New Arrow
+
 ### Sheep
 Added in 0.31_09 and scrapped in unknown version due new mob spawn, can still  spawnable via mods or editing save
 
