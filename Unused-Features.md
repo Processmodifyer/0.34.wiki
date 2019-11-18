@@ -15,7 +15,9 @@ Also, is scrapped in 0.32 due to a bug with skeletons
 ### Sheep
 Added in 0.31_09 and scrapped in unknown version due new mob spawn, can still  spawnable via mods or editing save
 ### Crocodille
-Crocodille is added in 0.33 without model like [Trapoline Without model](https://www.mariowiki.com/File:64trampolinebeta.png) in sm64 hard coded in-game like trapoline sm64 still spawnable via mods.
+Crocodille is added in 0.32_06 without model like [Trapoline Without model](https://www.mariowiki.com/File:64trampolinebeta.png) in sm64 hard coded in-game like trapoline sm64 still spawnable via mods.
+### CuteMil
+Is added in 0.34 without model and invisible, can drop 3 blue wool"Eyes" and 6 Yellow Wool"Jaket" due to a bug model
 ## Files
 ### Terrain2.png
 terrain2.png file Is unused file used for test end of blocks but is not used
