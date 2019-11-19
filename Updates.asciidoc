@@ -132,6 +132,34 @@ Sky Looks in lastest versions of minecraft
 
 Giant how spawnable via cheats instead of hacking the game (Scrapped in Beta)
 
+## 0.34
+
+### Addions
+
+Inventory (you can store things in.)
+
+Tnt Taker (called tnt pickuper or etc by other players, can loud chickEN sounds and summons tnt) and unspawnable Creeper valiant and texture of other valiants found in game files
+
+Added Cows (Cheat only, uses old sound)
+
+Added Cutemil (Can only Spawned via hacks, but model is invisible)
+
+Added Enderman (Don't teleport and have zombie sound and arms as placeholder)
+
+Option to change gamemode (Buggy)
+
+Torches (can placed in air like in 0.31 20091223-2)
+
+### Changes
+
+Wolfes how have sounds and model fixed and how get angry then player hurts them
+
+Gui Test in Cheats
+
+### Removials
+
+removed invert mouse option replaced by change gamemode option
+
 ## Pivate Testing:
 
 ## 0.32_01
@@ -164,30 +192,4 @@ Removed fire or lighter due lost of source code
 
 ## versions In development:
 
-## 0.34
-
-### Planned Addions
-
-Inventory (you can store things in.)
-
-Tnt Taker (called tnt pickuper or etc by other players, can loud chickEN sounds and summons tnt)
-
-Added Cows (Cheat only, uses old sound)
-
-Added Cutemil (Can only Spawned via hacks, but model is invisible)
-
-Added Enderman (Don't teleport and have zombie sound and arms as placeholder)
-
-Option to change gamemode (Buggy)
-
-Torches (can placed in air like in 0.31 20091223-2)
-
-### Planned Changes
-
-Wolfes how have sounds and model fixed and how get angry then player hurts them
-
-Gui Test in Cheats
-
-### Planned Removials
-
-removed invert mouse option replaced by change gamemode option
+0.34_01
