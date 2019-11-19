@@ -132,7 +132,7 @@ Sky Looks in lastest versions of minecraft
 
 Giant how spawnable via cheats instead of hacking the game (Scrapped in Beta)
 
-## 0.34
+## 0.34 pre 1
 
 ### Addions
 
@@ -151,6 +151,8 @@ Option to change gamemode (Buggy)
 Torches (can placed in air like in 0.31 20091223-2)
 
 ### Changes
+
+Changed side grass texture to make better than beta 1.5
 
 Wolfes how have sounds and model fixed and how get angry then player hurts them
 
