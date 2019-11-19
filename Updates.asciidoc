@@ -176,9 +176,11 @@ Added Cows (Cheat only, uses old sound)
 
 Added Cutemil (Can only Spawned via hacks, but model is invisible)
 
-Added Enderman (Don't teleport and don't have sound)
+Added Enderman (Don't teleport and have zombie sound and arms as placeholder)
 
 Option to change gamemode (Buggy)
+
+Torches (can placed in air like in 0.31 20091223-2)
 
 ### Planned Changes
 
