@@ -62,6 +62,22 @@ List of features is confirmed and don't added
 ### New Item Render
 Meitoned that will add new item render like in indev also, dropping feature
 
-But sadly has no added in any update
+But sadly has not added in any update
 ### Day and night cycle
 Day and night cycle is panned for 0.33 but is idea is scrapped
+
+# old Meitoned Features but added in new version
+
+### Crafting
+
+is planned for 0.31_09 and deleted idea in 0.33
+
+added: 0.34 pre 2 have crafting
+
+### Inventory
+
+The texture of inventory found in game files for long time but mentioned to be in game for 0.32_05
+
+added: 0.34 pre 1, inventory is added
+
+
