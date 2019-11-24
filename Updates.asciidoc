@@ -112,27 +112,7 @@ Easter eggs is added
 
 ## 0.33_04
 
-## pre1
-
-### Addions
-
-Chicken (only with cheats and drops 2 feathers)
-
-Unfinished Villager (only with Mods)
-
-"More..." in mobs cheat
-
-Wolfies (Broken Model, only with cheats) (don't get agressive on touch)
-
-Printer (only with Cheats but explodes 30 chickens on death and are neutral)
-
-### Changes
-
-Sky Looks in lastest versions of minecraft
-
-Giant how spawnable via cheats instead of hacking the game (Scrapped in Beta)
-
-## 0.34 pre 1
+## pre 1
 
 ### Addions
 
@@ -161,6 +141,24 @@ Gui Test in Cheats
 ### Removials
 
 removed invert mouse option replaced by change gamemode option
+## pre 2
+### Addions
+
+Crafting (craft 4 cobblestones = will result stone, 8 feathers will make white wool) press U to craft
+
+Steve head block, dropped by humans
+
+Bosses (giant creeper, king enderman, king skeleton) (cheat)
+
+Demonic creatures (cheat), at the time, only have 2: creeper and chicken
+
+## Changes
+
+Enderman now have their sounds istead of zombie sounds
+
+Changed angle of hands of skeletons 
+
+Improved mobs cheat to make gui lower
 
 ## Pivate Testing:
 
