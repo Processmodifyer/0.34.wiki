@@ -156,7 +156,7 @@ Demonic creatures (cheat), at the time, only have 2: creeper and chicken
 
 ## Changes
 
-Enderman now have their sounds istead of zombie sounds
+Enderman now have their sounds instead of zombie sounds
 
 Changed angle of hands of skeletons 
 
