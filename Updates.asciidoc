@@ -141,7 +141,9 @@ Gui Test in Cheats
 ### Removials
 
 removed invert mouse option replaced by change gamemode option
+
 ## pre 2
+
 ### Addions
 
 Crafting (craft 4 cobblestones = will result stone, 8 feathers will make white wool) press U to craft
