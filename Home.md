@@ -1,4 +1,4 @@
-welcome to minecraft classic 0.33 wiki
+welcome to minecraft classic 0.33 wiki DELETED
 
 in minecraft coder pack, allows to you create:
 
